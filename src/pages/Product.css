@@ -1,0 +1,13 @@
+.Product{
+    position: relative;
+    width: 80%;
+    left: 300px;
+    top: 200px;
+}
+
+.Product .prodctItems{
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
